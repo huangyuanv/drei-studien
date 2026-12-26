@@ -1,0 +1,35 @@
+---
+import {studies,policy} from '../studies.mjs';
+---
+<!doctype html>
+<html lang="de-CH">
+<head>
+ <meta charset="utf-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1"/>
+ <meta http-equiv="Content-Security-Policy" content={policy} />
+ <meta name="description" content="Drei unabhängige Designstudien von huangyuanv für Beratung, Coaching und Bewegung. Mit KI entworfen und mit Astro umgesetzt."/>
+ <title>Drei Webdesign-Studien · huangyuanv</title>
+ <link is:inline rel="stylesheet" href="./styles.css" />
+ <link is:inline rel="stylesheet" href="./gallery.css" />
+</head>
+<body class="folio">
+ <header class="line"><div class="wordmark"><svg viewBox="0 0 42 30" aria-hidden="true" height="30" width="42"><path fill="#144536" d="M0 29 9 1h9L9 29z"/><path fill="#1b40e5" d="M12 29 21 1h9l-9 28z"/><path fill="#bb502c" d="M24 29 33 1h9l-9 28z"/></svg>huangyuanv</div><span>Webdesign <b>·</b> 2026</span></header>
+ <main>
+  <div class="intro">
+    <h1>Drei <em>Studien.</em></h1>
+    <p>Beratung, Coaching und Bewegung. Jede Seite lässt sich ausprobieren, vom mobilen Menü bis zum Kursplan.</p>
+  </div>
+  <div class="gallery">
+   {studies.map((s,i)=>(
+    <a class={'panel '+s.slug} href={'./'+s.slug+'.html'}>
+     <figure><img src={'./drawings/'+s.slug+'.svg'} loading="eager" alt={s.alt} /></figure>
+     <div class="category"><span>0{i+1}</span>{s.field}</div>
+     <div class="mast"><h2>{s.name}</h2><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16"/></svg></div>
+     <p>{s.note}</p>
+    </a>
+   ))}
+  </div>
+ </main>
+ <footer class="line"><p>Freie Entwürfe für fiktive Marken. Mit OpenAI Codex erstellt.</p><span>Astro <b>·</b> HTML <b>·</b> CSS <b>·</b> SVG</span></footer>
+</body>
+</html>

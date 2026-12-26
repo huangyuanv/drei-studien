@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.woff2 binary
+*-OFL.txt -text
+docs/** -text

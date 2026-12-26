@@ -1,0 +1,81 @@
+.route{background:#193bdb;color:#fcfcf6;--acid:#e5fe74;--snow:#f7f7f0;--ink:#14213e}
+.route header{height:96px;background:#193bdb;margin-inline:5.6cqw;border-bottom:1px solid #ffffff54;font-size:17px;font-weight:600}
+.route .brand{font:750 33px/.99 Archivo,Arial,sans-serif;letter-spacing:-.042em;margin-right:auto;gap:11px}
+.route .brand svg{width:39px;height:39px;color:var(--acid)}
+.route .ask{margin-left:3.7cqw;padding:12px 19px;border:1.2px solid #fff}
+.route .ask:hover{background:var(--snow);color:#193bdb;text-decoration:none}
+.route .nav .mobile-contact{display:none}
+.route .hero{display:grid;align-items:center;grid-template-columns:48% 1fr;gap:2.6cqw;padding:22px 5.6cqw 30px 3.85cqw;min-height:568px}
+.route .illustration{display:flex;align-items:center;justify-content:center;max-height:514px;aspect-ratio:756/547;width:100%;margin:auto}
+.route .intro{padding:0}
+.route .section-label{font-weight:600;letter-spacing:.115em;color:#f8faff;font-size:13px}
+.route .section-label i{display:block;height:10px;width:10px;background:var(--acid)}
+.route h1{font:790 7.04cqw/.936 Archivo,Arial,sans-serif;letter-spacing:-.053em;word-spacing:.068em;margin:32px 0 25px}
+.route h1 em{font-style:normal;color:var(--acid)}
+.route .intro p{max-width:24.2em;font-size:clamp(18px,1.45cqw,24px);line-height:1.4;color:#f4f6ff;letter-spacing:-.019em;text-wrap:pretty}
+.route .primary{background:var(--acid);color:#172645;gap:34px;margin-top:30px;font-size:18px;font-weight:750;letter-spacing:-.018em;padding:17px 24px}
+.route .primary:hover{background:#fff;text-decoration:none}
+.route .strip{display:grid;grid-template-columns:31.7% 1fr;background:var(--snow);color:var(--ink);min-height:272px;padding:35px 5.6cqw;align-items:center}
+.route .strip h2{font:750 3.53cqw/.97 Archivo,Arial,sans-serif;align-self:start;margin-top:10px;letter-spacing:-.041em;word-spacing:.046em}
+.route .strip h2 span{color:#193bdb}
+.route .stage{display:grid;width:100%;grid-template-columns:3.85cqw 41% 1fr auto;text-align:left;align-items:center;gap:0;min-height:66px;color:var(--ink)}
+.route .stage+.stage{border-top:1px solid #acb1b6}
+.route .stage .no{font:700 16px/1.2 DM,sans-serif;color:#193bdb;font-variant-numeric:tabular-nums}
+.route .stephead{font:650 clamp(21px,1.87cqw,33px)/1.15 Archivo,Arial,sans-serif;letter-spacing:-.035em}
+.route .question{font-size:clamp(16px,1.255cqw,22px);line-height:1.3;letter-spacing:-.018em;color:#3e4b60}
+.route .stage .arrow{width:24px;height:24px;color:#193bdb}
+.route .stage:hover{color:#193bdb;text-decoration:none}
+@container (min-width:1580px){
+ .route .hero{min-height:39.45cqw}
+ .route .illustration{max-height:36.5cqw}
+ .route .strip{min-height:19cqw}
+ .route .stage{min-height:4.65cqw}
+}
+@container (max-width:1170px){
+ .route .hero{min-height:498px}
+ .route .section-label{font-size:11px}
+ .route .strip{grid-template-columns:31% 1fr}
+ .route .stage{grid-template-columns:4.2cqw 37% 1fr auto}
+ .route .stephead{font-size:2cqw}
+ .route .question{font-size:1.48cqw}
+}
+@container (max-width:940px){
+ .route header{height:80px}
+ .route .hero{min-height:454px}
+ .route .section-label{font-size:10px;letter-spacing:.08em;gap:8px}
+ .route .intro p{font-size:17px}
+ .route .strip{grid-template-columns:1fr;gap:18px;padding-block:35px}
+ .route .strip h2{font-size:39px;margin:0}
+ .route .stephead{font-size:2.7cqw}
+ .route .question{font-size:1.85cqw}
+ .route .stage{grid-template-columns:6cqw 38% 1fr auto}
+ .route header .nav.is-open{left:-5.6cqw;right:-5.6cqw;border-color:#fff6}
+}
+@container (max-width:700px){
+ .route header{height:70px;margin-inline:6.15cqw}
+ .route .brand{font-size:27px;gap:7px}
+ .route .brand svg{height:31px;width:31px}
+ .route .ask{display:none}
+ .route .nav .mobile-contact{display:flex}
+ .route .hero{display:flex;flex-direction:column;gap:0;min-height:0;padding:0}
+ .route .intro{order:-1;width:100%;padding:29px 6.15cqw 0}
+ .route .section-label{font-size:clamp(9px,2.9cqw,13px);letter-spacing:.08em;gap:8px}
+ .route .section-label i{width:8px;height:8px}
+ .route h1{font-size:clamp(41px,14.1cqw,84px);line-height:.945;margin:18px 0 14px;letter-spacing:-.044em}
+ .route .intro p{font-size:clamp(15px,4.1cqw,19px);line-height:1.43;max-width:25em;text-wrap:balance}
+ .route .primary{font-size:15px;gap:22px;padding:14px 19px;margin-top:19px}
+ .route .illustration{width:79%;margin:0 auto 11px;max-height:326px}
+ .route .strip{display:block;min-height:0;padding:23px 6.15cqw 22px}
+ .route .strip h2{font-size:clamp(31px,8.8cqw,44px);margin-bottom:12px}
+ .route .stage{min-height:76px;grid-template-columns:37px 1fr auto;grid-template-rows:auto auto;row-gap:3px;align-content:center}
+ .route .stage .no{font-size:14px;grid-row:1/3;align-self:start;margin-top:3px}
+ .route .stephead{font-size:clamp(19px,5.15cqw,24px);line-height:1.14;grid-column:2;grid-row:1}
+ .route .question{font-size:clamp(14px,3.68cqw,18px);grid-column:2;grid-row:2}
+ .route .stage .arrow{grid-row:1/3;grid-column:3;width:20px;height:20px}
+}
+@container (max-width:359px){
+ .route .stage{grid-template-columns:29px 1fr auto}
+ .route .question{font-size:13.5px}
+ .route .section-label{letter-spacing:.04em}
+ .route .brand{font-size:24px}
+}

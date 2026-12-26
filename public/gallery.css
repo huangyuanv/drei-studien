@@ -1,0 +1,32 @@
+.folio{--ink:#132824;--muted:#475950;--line:#ced4c8;color:var(--ink);background:#f9f8f3;max-width:1700px;margin:0 auto;padding:0 clamp(22px,5vw,92px);font:400 18px/1.48 DM,sans-serif}
+.folio .line,.folio .wordmark,.folio .intro,.folio .mast,.folio .category{display:flex;align-items:center}
+.folio .line,.folio .intro,.folio .mast{justify-content:space-between;gap:24px}
+.folio .line{font-size:15px;line-height:1.55;color:var(--muted);font-weight:500}
+.folio .line b{margin-inline:5px}
+.folio header{padding:26px 0;border-bottom:1px solid var(--line)}
+.folio .wordmark{font-size:23px;letter-spacing:-1px;font-weight:760;gap:13px;color:var(--ink)}
+.folio .intro{margin:clamp(42px,5.6vw,105px) 0 clamp(34px,3.8vw,67px);align-items:end}
+.folio h1{font:400 clamp(68px,8.4vw,156px)/.96 News,Georgia,serif;letter-spacing:-.061em}
+.folio h1 em{font-style:italic}
+.folio .intro p{max-width:34ch;margin-bottom:10px;font-size:clamp(17px,1.29vw,21px);text-wrap:pretty;color:var(--muted)}
+.folio .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.2vw,40px)}
+.folio figure{padding:0;margin:0;aspect-ratio:1.3;overflow:hidden;border-radius:5px;background:#eee8d6}
+.folio .kursfalter figure{background:#193bd8}
+.folio figure img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .43s cubic-bezier(.25,.75,.18,1)}
+.folio .kursfalter img{padding:7%;object-fit:contain}
+.folio .lehmlicht figure{background:#fbedde}
+.folio .panel{color:inherit;text-decoration:none;display:block}
+.folio .category{gap:12px;font-size:14px;letter-spacing:.01em;font-weight:550;color:var(--muted);margin:22px 0 18px}
+.folio .category span{padding-right:12px;font-weight:700;border-right:1px solid #abb6a6;font-variant-numeric:tabular-nums;color:var(--ink)}
+.folio .mast{gap:8px;align-items:baseline}
+.folio .mast svg{transition:transform .22s;max-width:7vw}
+.folio .panel:hover img,.folio .panel:focus-visible img{transform:scale(1.04)}
+.folio .panel:focus-visible{outline:3px solid #193bd8;outline-offset:7px}
+.folio .panel:hover .mast svg{transform:translate(2px,-3px)}
+.folio h2{font:420 clamp(35px,3.4vw,54px)/1.05 News,Georgia,serif;letter-spacing:-.05em}
+.folio .panel p{font-size:clamp(16px,1.21vw,19px);line-height:1.48;max-width:36ch;margin-top:8px;color:var(--muted);text-wrap:pretty}
+.folio footer{margin-top:clamp(42px,5.8vw,95px);padding:24px 0 32px;border-top:1px solid var(--line)}
+@media(max-width:950px){.folio .intro{align-items:flex-start;flex-direction:column;gap:12px}.folio .intro p{max-width:56ch;margin-bottom:0}.folio .category{font-size:12px;gap:8px}.folio .category span{padding-right:8px}.folio .mast svg{width:22px;height:22px}.folio footer.line{font-size:13px}}
+@media(max-width:780px){.folio .gallery{grid-template-columns:1fr;gap:42px}.folio .panel p{max-width:47ch}.folio .mast svg{width:26px;height:26px}.folio .category{font-size:14px;margin:16px 0 12px;gap:12px}.folio figure{aspect-ratio:1.55}.folio h2{font-size:42px}.folio footer.line{flex-direction:column;align-items:flex-start;gap:10px}.folio .intro{gap:18px;margin:43px 0 34px}.folio h1{font-size:clamp(50px,14.8vw,97px)}.folio header.line{gap:5px;font-size:13px;padding:20px 0}.folio .wordmark{font-size:20px;gap:8px}.folio .wordmark svg{width:32px}.folio .line b{margin-inline:2px}}
+@media(max-width:369px){.folio{padding:0 16px}.folio .wordmark{font-size:17px}.folio header.line{font-size:11px}.folio .wordmark svg{width:27px}.folio .intro p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.folio figure img,.folio .mast svg{transition:none}.folio .panel:hover img,.folio .panel:focus-visible img,.folio .panel:hover .mast svg{transform:none}}

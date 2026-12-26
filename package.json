@@ -1,0 +1,12 @@
+{
+  "name": "drei-studien",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  }
+}

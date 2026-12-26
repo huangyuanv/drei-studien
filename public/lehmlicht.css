@@ -1,0 +1,87 @@
+.earth{--wine:#6c2926;--peach:#fff4ea;--line:#cfa99a;background:var(--peach);color:var(--wine);font:450 17px/1.4 DM,sans-serif}
+.earth header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:inherit;height:100px;border-bottom:1px solid var(--line);margin-inline:4.17cqw}
+.earth .brand{font:400 43px/.99 Instrument,Georgia,serif;letter-spacing:-.022em;gap:12px;justify-content:center}
+.earth .brand svg{height:43px;width:43px;color:#9f4737}
+.earth .side{display:flex;gap:3cqw;align-items:center;justify-content:flex-end}
+.earth header button{font-size:17px;font-weight:500}
+.earth .ask{border-radius:60px;padding:13px 23px;background:var(--wine);color:var(--peach)}
+.earth .ask:hover{background:#903e31;text-decoration:none}
+.earth .nav .mobile-contact{display:none}
+.earth .tagline{min-height:216px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;padding:20px 4cqw 32px;text-align:center}
+.earth h1{font:400 7.45cqw/.985 Instrument,Georgia,serif;letter-spacing:-.034em;word-spacing:.024em}
+.earth h1 em{color:#a24d3b;letter-spacing:-.03em}
+.earth .tagline p{font-size:clamp(18px,1.42cqw,24px);line-height:1.4;letter-spacing:-.015em;font-weight:430}
+.earth .room{width:91.66%;height:27.0833cqw;overflow:hidden;position:relative;margin-inline:auto}
+.earth .roster{margin-inline:4.17cqw;min-height:230px;padding:20px 0 21px}
+.earth .roster-top,.earth .class-line,.earth .days{display:flex;align-items:center;justify-content:space-between}
+.earth .roster-top{height:85px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.earth h2{font:400 53px/1 Instrument,Georgia,serif;letter-spacing:-.026em}
+.earth .days{gap:10px}
+.earth .day{width:46px;height:46px;min-width:44px;border-radius:50%;font-size:17px;font-weight:500;letter-spacing:-.014em}
+.earth .day:hover{background:#f2dbce;text-decoration:none}
+.earth .day[aria-pressed=true]{color:var(--peach);background:var(--wine)}
+.earth .class-line[hidden]{display:none}
+.earth .class-line{display:grid;grid-template-columns:23% 37% 1fr auto;min-height:97px;column-gap:14px}
+.earth .class-time{font-size:22px;font-weight:450;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.earth .class-line h3{font:400 38px/1.14 Instrument,Georgia,serif;letter-spacing:-.018em}
+.earth .level{font-size:18px;letter-spacing:-.01em}
+.earth .detail{border:1px solid currentColor;border-radius:60px;gap:20px;padding:12px 22px;font-size:16px;font-weight:550}
+.earth .detail:hover{background:#f2dbce;text-decoration:none}
+@container (min-width:1650px){
+ .earth .tagline{min-height:15cqw}
+ .earth .roster{padding-block:2.2cqw}
+}
+@container (max-width:1180px){
+ .earth .class-line{grid-template-columns:20% 31% 1fr auto}
+ .earth .class-line h3{font-size:34px}
+ .earth .class-time{font-size:18px}
+ .earth .level{font-size:16px}
+ .earth .room{height:33cqw}
+}
+@container (max-width:940px){
+ .earth header{display:flex;height:84px;margin-inline:5.6cqw}
+ .earth header .nav{display:none}
+ .earth header .nav.is-open{left:-5.6cqw;right:-5.6cqw;border-color:var(--line);background:var(--peach)}
+ .earth header .faq{display:none}
+ .earth .nav .mobile-contact{display:flex}
+ .earth .nav .mobile-contact:last-child{display:none}
+ .earth .tagline{min-height:186px}
+ .earth h1{font-size:9.4cqw}
+ .earth .brand{font-size:37px}
+ .earth .brand svg{width:37px;height:37px}
+ .earth .roster{margin-inline:5.6cqw}
+ .earth .room{height:43cqw;width:88.8%}
+ .earth .room svg{width:119%;position:absolute;left:-5%}
+ .earth .class-line{grid-template-columns:22% 1fr auto}
+ .earth .class-line h3{font-size:33px}
+ .earth .level{display:none}
+}
+@container (max-width:700px){
+ .earth header{height:72px;margin-inline:6.15cqw}
+ .earth .brand{font-size:34px;gap:8px}
+ .earth .brand svg{height:34px;width:34px}
+ .earth .ask{display:none}
+ .earth .nav .mobile-contact:last-child{display:flex}
+ .earth .tagline{min-height:226px;gap:14px;padding:21px 6.15cqw 27px}
+ .earth h1{font-size:clamp(56px,15.85cqw,78px);line-height:.963;letter-spacing:-.026em}
+ .earth h1 em{display:block}
+ .earth .tagline p{font-size:clamp(15px,4cqw,18px);max-width:22em;line-height:1.42;text-wrap:balance}
+ .earth .tagline p span{display:block}
+ .earth .room{height:88cqw;max-height:408px;width:100%}
+ .earth .room svg{width:297.9%;left:-28%;height:100%}
+ .earth .roster{margin-inline:6.15cqw;min-height:294px;padding:24px 0 22px}
+ .earth .roster-top{height:auto;display:block;padding-bottom:14px}
+ .earth h2{font-size:42px;margin-bottom:14px}
+ .earth .days{gap:5px}
+ .earth .day{font-size:16px;width:44px;height:44px}
+ .earth .class-line{grid-template-columns:1fr auto;grid-template-rows:auto auto auto;align-content:center;gap:1px 10px;min-height:126px;padding-top:5px}
+ .earth .class-time{font-size:15px;grid-row:1;grid-column:1}
+ .earth .class-line h3{font-size:29px;grid-row:2;grid-column:1;margin-top:3px}
+ .earth .level{display:block;font-size:14px;grid-row:3;grid-column:1}
+ .earth .detail{grid-row:1/4;grid-column:2;gap:8px;padding:12px 15px;font-size:14px}
+}
+@container (max-width:359px){
+ .earth .day{width:42px;height:42px;min-width:42px}
+ .earth .detail{font-size:13px;padding-inline:10px;gap:4px}
+ .earth .class-line h3{font-size:25px}
+}

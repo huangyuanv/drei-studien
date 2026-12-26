@@ -1,0 +1,5 @@
+.study-note > div {display:grid;gap:5px}
+.study-note nav {display:flex;gap:24px;justify-content:flex-start;flex-wrap:wrap}
+.study-note a {display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#243b35;font-size:15px;font-weight:650;text-underline-offset:4px}
+.study-note a:hover {color:#98472c}
+.study-note a:focus-visible {outline:2px solid currentColor;outline-offset:3px}

@@ -1,0 +1,36 @@
+---
+import {studies,policy} from '../studies.mjs';
+import {readFileSync} from 'node:fs';
+import {join} from 'node:path';
+export function getStaticPaths() {
+  return studies.map((s,i)=>({
+    params:{slug:s.slug},
+    props:{study:s,next:studies[(i+1)%studies.length]}
+  }));
+}
+const {study,next}=Astro.props;
+// Local, reviewed project files only. No request data is interpolated.
+const content=readFileSync(join(process.cwd(),'src','blocks',study.slug+'.html'),'utf8');
+---
+<!doctype html>
+<html lang="de-CH">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content={policy} />
+  <meta name="robots" content="noindex" />
+  <meta name="description" content={'Eine fiktive Webdesign-Studie mit KI. '+study.note} />
+  <title>{study.name} · {study.field} · Designstudie</title>
+  <link is:inline rel="stylesheet" href="./styles.css" />
+  <link is:inline rel="stylesheet" href={'./'+study.slug+'.css'} />
+  <link is:inline rel="stylesheet" href="./wayfinding.css" />
+ </head>
+ <body>
+  <Fragment set:html={content} />
+  <footer class="study-note">
+   <div><strong>{study.name} · Designstudie</strong><span>Fiktive Marke · Mit KI erstellt · Kein Kundenauftrag · Keine Buchung möglich</span></div>
+   <nav aria-label="Weitere Studien"><a href="./index.html">Alle Studien</a><a href={'./'+next.slug+'.html'}>{next.name} <span aria-hidden="true">→</span></a></nav>
+  </footer>
+  <script is:inline src="./study.js"></script>
+ </body>
+</html>
